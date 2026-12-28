@@ -3,18 +3,8 @@
 all: README.md
 
 README.md: guessinggame.sh makefile FORCE
-	@echo "# Guessing Game" > README.md
-	@echo "" >> README.md
-	@echo "A Bash game where you guess the number of files in the current directory." >> README.md
-	@echo "" >> README.md
-	@echo "## Run the game" >> README.md
-	@echo "" >> README.md
-	@echo '`bash guessinggame.sh`' >> README.md
-	@echo "" >> README.md
-	@echo "## Project information" >> README.md
-	@echo "" >> README.md
-	@echo "Make executed on: $$(date '+%Y-%m-%d %H:%M:%S %Z')" >> README.md
-	@echo "" >> README.md
-	@echo "Lines in guessinggame.sh: $$(wc -l < guessinggame.sh | tr -d ' ')" >> README.md
+	@printf '%s\n' '# Guessing Game' '' 'A Bash game in which you guess how many regular files are in the current directory.' '' '## How to play' '' '1. Open a terminal in the project directory.' '2. Run: `bash guessinggame.sh`' '3. Enter your guess and follow the hints until you find the correct number.' '' '## Requirements' '' '- Bash' '- GNU Make' '' '## Project information' '' > README.md
+	@printf 'Generated on: %s\n' "$$(date '+%Y-%m-%d %H:%M:%S %Z')" >> README.md
+	@printf 'Lines in guessinggame.sh: %s\n' "$$(wc -l < guessinggame.sh | tr -d '[:space:]')" >> README.md
 
 FORCE:
