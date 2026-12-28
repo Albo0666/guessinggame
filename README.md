@@ -1,13 +1,19 @@
 # Guessing Game
 
-A Bash game where you guess the number of files in the current directory.
+A Bash game in which you guess how many regular files are in the current directory.
 
-## Run the game
+## How to play
 
-Run the following command in the project directory:
+1. Open a terminal in the project directory.
+2. Run: `bash guessinggame.sh`
+3. Enter your guess and follow the hints until you find the correct number.
 
-`bash guessinggame.sh`
+## Requirements
 
-## Generate this README
+- Bash
+- GNU Make
 
-Run `make` to regenerate this file with the execution date and time and the number of lines in `guessinggame.sh`.
+## Project information
+
+Generated on: 2026-12-28 14:51 UTC
+Lines in guessinggame.sh: 37
